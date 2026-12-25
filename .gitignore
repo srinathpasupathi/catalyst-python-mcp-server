@@ -1,0 +1,12 @@
+.catalystrc
+.build/
+mcp_app/build/
+node_modules/
+*.log
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+# Holds your settings. The example next to it is the one to commit.
+mcp_app/app-config.json
+REPO.json

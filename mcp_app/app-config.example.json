@@ -1,0 +1,12 @@
+{
+  "command": "python3 -u main.py",
+  "stack": "python_3_13",
+  "build_path": "./build",
+  "memory": 512,
+  "env_variables": {
+    "MCP_TOKEN_SHA256": "replace-me"
+  },
+  "scripts": {
+    "predeploy": "python build.py"
+  }
+}

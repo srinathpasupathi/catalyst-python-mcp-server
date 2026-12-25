@@ -1,0 +1,8 @@
+{
+  "appsail": [
+    {
+      "name": "python-mcp-server",
+      "source": "mcp_app"
+    }
+  ]
+}
